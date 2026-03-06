@@ -49,3 +49,6 @@ Authentication failures occurred during early SSH sessions. The issue was traced
 ## File Structure and Backups
 * `smb.conf`: Backup of the Samba configuration for the NAS shares.
 * `setup_log.txt`: Detailed commands used during the installation process.
+
+![IMG_6384](https://github.com/user-attachments/assets/3a0170a9-52bb-42e3-b515-59235ac4e0a1)
+<img width="1245" height="1028" alt="Screenshot 2026-03-06 at 4 55 14 PM" src="https://github.com/user-attachments/assets/72f62188-8321-49c1-a86b-6f725438beb1" />
